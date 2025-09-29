@@ -40,7 +40,6 @@ The system consists of three main components:
 worker.cmd = exec.CommandContext(ctx, "php", "laravel/artisan", "queue:run-job")
 ```
 
-The breakthrough came from maintaining long-running PHP processes instead of spawning new ones for each job. Even with just one persistent process, performance improved dramatically by eliminating Laravel's expensive bootstrap overhead.
 
 **Concurrent Job Distribution**
 ```go
